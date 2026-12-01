@@ -15,7 +15,7 @@ ButtonsWidget is a home screen widget which allows you to configure your widget 
 - 🧱 **Choose your own layout** — the configurable grid allows you to create a custom layout
 - 💾 **Export and import layout** — backup or share your layout
 - 🎨 **Text, emoji and icons** — label buttons with text, including emoji, or your own icon
-- ✋ **Drag and drop** — to reposition a button in the editor just long press it and drag it it
+- ✋ **Drag and drop** — to reposition a button in the settings just long press it and drag it
 - 🛡️ **Your data is yours** — no ads, no external monitoring, no measurements. The only requests are to URLs you configured
 - 🤝 Open source **AGPL license** — you can modify the code for your fittings
 
