@@ -81,6 +81,8 @@
                 <Button style="@style/UnicodeButton" android:text="⏪" />
                 <Button style="@style/UnicodeButton" android:text="⏹️" />
                 <Button style="@style/UnicodeButton" android:text="▶️" />
+                <Button style="@style/UnicodeButton" android:text="⏯️" />
+                <Button style="@style/UnicodeButton" android:text="⏸️" />
                 <Button style="@style/UnicodeButton" android:text="⏩" />
                 <Button style="@style/UnicodeButton" android:text="🔊" />
                 <Button style="@style/UnicodeButton" android:text="🔉" />

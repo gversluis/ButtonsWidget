@@ -11,9 +11,9 @@ android {
         applicationId = "nodomain.widget.buttons"
         minSdk = 31
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0"
-
+        versionCode = 101
+        versionName = "1.1"
+        setProperty("archivesBaseName", "ButtonsWidget-v" + versionName)
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
